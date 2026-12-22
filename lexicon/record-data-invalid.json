@@ -105,6 +105,22 @@
     }
   },
   {
+    "name": "blob ref with dag-cbor CID",
+    "rkey": "demo",
+    "data": {
+      "$type": "example.lexicon.record",
+      "integer": 1,
+      "blob": {
+        "$type": "blob",
+        "mimeType": "text/plain",
+        "size": 12345,
+        "ref": {
+          "$link": "bafyreiclp443lavogvhj3d2ob2cxbfuscni2k5jk7bebjzg7khl3esabwq"
+        }
+      }
+    }
+  },
+  {
     "name": "invalid array",
     "rkey": "demo",
     "data": {
